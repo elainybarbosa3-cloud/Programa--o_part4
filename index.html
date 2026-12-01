@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de estudantes</title>
+    
+</head>
+<body>
+    <header>
+        <h1>Cadastro de estudantes</h1>
+       <h3>preencha seus dados para criar sua conta</h3>
+    </header>
+    <form action="salvar.html" method="get">
+        <fieldset>
+            <legend>Dados pessoais</legend>
+            <label for="UserName">Nome completo:</label>
+            <input type="text" id="UserName" name="user" placeholder="Digite o seu nome completo" required><br>
+
+            <label for="UserEmail">E-mail:</label>
+            <input type="email" id="UserEmail" name="email" placeholder="Digite seu e-mail" required><br>
+
+            <label for="date">Data de Nascimento:</label>
+            <input type="date" id="date" name="data" placeholder="Digite seu e-mail" required><br>
+
+            <label for="City">E-mail:</label>
+            <input type="text" id="city" name="city" placeholder="Digite sua cidade" required><br>
+
+
+
+            <label for="UserGender">Gênero:</label>
+        <select id="UserGender" name="gender">
+            <option value="Masculino">Masculino</option>
+            <option value="Feminino">Feminino</option>
+            <option value="Trans">Trans</option>
+            <option value="Outros">Outros</option>
+        </select>
+        </fieldset>
+
+         <button type="submit">Enviar</button>
+    </form>
+   
+    <input type="submit" value="Submit">
+
+    
+</body>
+</html>
