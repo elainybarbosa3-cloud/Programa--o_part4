@@ -30,4 +30,4 @@ with open("alunos.txt", "w", encoding="utf-8") as arquivo:
 #fazendo uma leitura
 with open("alunos.txt", "r", encoding="utf-8") as arquivo:
     for linha in arquivo:
-        print(linha)
+        print(linha.strip())  # strip() remove espaços em branco no início e no final da linha
